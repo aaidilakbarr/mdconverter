@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local config
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE
+.idea/
+.vscode/
+*.suo
+*.user
+*.userossc
+*.sln.docstates
+
+# Cache and temp
+.cache/
+.temp/
+tmp/
+temp/
+*.tmp
+
+# Local exports and generated documents
+exports/
+*.pdf
+*.docx
+
+# Coverage and testing
+coverage/
+*.lcov
+
+# Vite
+.vite/
